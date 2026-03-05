@@ -38,7 +38,7 @@ func startBackgroundJobs() {
 func scra() {
 
 	err := fetchAndStore(
-		"https://webnodejs.chittorgarh.com/cloud/ipo/list-read",
+		os.Getenv("u1"),
 		"ipos.json",
 	)
 
@@ -49,7 +49,7 @@ func scra() {
 func gml() {
 
 	err := fetchAndStoree(
-		"https://webnodejs.investorgain.com/cloud/new/report/data-read/331/1/3/2026/2025-26/0/all",
+		os.Getenv("u2"),
 		"gmp.json",
 	)
 
